@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/sridharvjk-collab/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/sridharvjk-collab/leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/sridharvjk-collab/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0416-partition-equal-subset-sum](https://github.com/sridharvjk-collab/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0724-find-pivot-index](https://github.com/sridharvjk-collab/leetcode/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/sridharvjk-collab/leetcode/tree/master/0875-koko-eating-bananas) |
 | [0973-k-closest-points-to-origin](https://github.com/sridharvjk-collab/leetcode/tree/master/0973-k-closest-points-to-origin) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/sridharvjk-collab/leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/sridharvjk-collab/leetcode/tree/master/0070-climbing-stairs) |
+| [0416-partition-equal-subset-sum](https://github.com/sridharvjk-collab/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0552-student-attendance-record-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/0552-student-attendance-record-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/sridharvjk-collab/leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
@@ -223,4 +225,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/sridharvjk-collab/leetcode/tree/master/0268-missing-number) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/sridharvjk-collab/leetcode/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/sridharvjk-collab/leetcode/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
