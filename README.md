@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/sridharvjk-collab/leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/sridharvjk-collab/leetcode/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/sridharvjk-collab/leetcode/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/sridharvjk-collab/leetcode/tree/master/0322-coin-change) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sridharvjk-collab/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sridharvjk-collab/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sridharvjk-collab/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/sridharvjk-collab/leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/sridharvjk-collab/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0322-coin-change](https://github.com/sridharvjk-collab/leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/sridharvjk-collab/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/sridharvjk-collab/leetcode/tree/master/0496-next-greater-element-i) |
 | [0506-relative-ranks](https://github.com/sridharvjk-collab/leetcode/tree/master/0506-relative-ranks) |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/sridharvjk-collab/leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/sridharvjk-collab/leetcode/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/sridharvjk-collab/leetcode/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/sridharvjk-collab/leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/sridharvjk-collab/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0552-student-attendance-record-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/0552-student-attendance-record-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/sridharvjk-collab/leetcode/tree/master/1137-n-th-tribonacci-number) |
@@ -247,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/sridharvjk-collab/leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/sridharvjk-collab/leetcode/tree/master/0416-partition-equal-subset-sum) |
 ## 0-1 Knapsack
 |  |
@@ -256,4 +260,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/sridharvjk-collab/leetcode/tree/master/0496-next-greater-element-i) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/sridharvjk-collab/leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
