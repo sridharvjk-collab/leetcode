@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/sridharvjk-collab/leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0146-lru-cache](https://github.com/sridharvjk-collab/leetcode/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/sridharvjk-collab/leetcode/tree/master/0147-insertion-sort-list) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Recursion
 |  |
 | ------- |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/sridharvjk-collab/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0506-relative-ranks](https://github.com/sridharvjk-collab/leetcode/tree/master/0506-relative-ranks) |
 | [0973-k-closest-points-to-origin](https://github.com/sridharvjk-collab/leetcode/tree/master/0973-k-closest-points-to-origin) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Merge Sort
 |  |
 | ------- |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/sridharvjk-collab/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sridharvjk-collab/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/sridharvjk-collab/leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -222,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/sridharvjk-collab/leetcode/tree/master/0258-add-digits) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Number Theory
 |  |
 | ------- |
@@ -263,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/sridharvjk-collab/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/sridharvjk-collab/leetcode/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/sridharvjk-collab/leetcode/tree/master/0496-next-greater-element-i) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -288,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/sridharvjk-collab/leetcode/tree/master/0146-lru-cache) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Euclidean Algorithm
 |  |
 | ------- |
@@ -296,4 +302,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1447-simplified-fractions](https://github.com/sridharvjk-collab/leetcode/tree/master/1447-simplified-fractions) |
+## Ordered Set
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 <!---LeetCode Topics End-->
