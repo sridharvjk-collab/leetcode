@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sridharvjk-collab/leetcode/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sridharvjk-collab/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
+| [0420-strong-password-checker](https://github.com/sridharvjk-collab/leetcode/tree/master/0420-strong-password-checker) |
 | [0506-relative-ranks](https://github.com/sridharvjk-collab/leetcode/tree/master/0506-relative-ranks) |
 | [0973-k-closest-points-to-origin](https://github.com/sridharvjk-collab/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/sridharvjk-collab/leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/sridharvjk-collab/leetcode/tree/master/0058-length-of-last-word) |
 | [0140-word-break-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/0140-word-break-ii) |
+| [0420-strong-password-checker](https://github.com/sridharvjk-collab/leetcode/tree/master/0420-strong-password-checker) |
 | [0551-student-attendance-record-i](https://github.com/sridharvjk-collab/leetcode/tree/master/0551-student-attendance-record-i) |
 | [1447-simplified-fractions](https://github.com/sridharvjk-collab/leetcode/tree/master/1447-simplified-fractions) |
 ## Trie
@@ -339,4 +341,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/sridharvjk-collab/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+## Greedy
+|  |
+| ------- |
+| [0420-strong-password-checker](https://github.com/sridharvjk-collab/leetcode/tree/master/0420-strong-password-checker) |
 <!---LeetCode Topics End-->
