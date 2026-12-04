@@ -291,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/sridharvjk-collab/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0551-student-attendance-record-i](https://github.com/sridharvjk-collab/leetcode/tree/master/0551-student-attendance-record-i) |
 | [1447-simplified-fractions](https://github.com/sridharvjk-collab/leetcode/tree/master/1447-simplified-fractions) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/sridharvjk-collab/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Trie
 |  |
 | ------- |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/sridharvjk-collab/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/sridharvjk-collab/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/sridharvjk-collab/leetcode/tree/master/0496-next-greater-element-i) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/sridharvjk-collab/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Knapsack Problem
 |  |
