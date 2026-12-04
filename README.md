@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1901-find-a-peak-element-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/sridharvjk-collab/leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sridharvjk-collab/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/sridharvjk-collab/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2974-minimum-number-game](https://github.com/sridharvjk-collab/leetcode/tree/master/2974-minimum-number-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Two Pointers
@@ -203,14 +204,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/sridharvjk-collab/leetcode/tree/master/0207-course-schedule) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sridharvjk-collab/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/sridharvjk-collab/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/sridharvjk-collab/leetcode/tree/master/0207-course-schedule) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/sridharvjk-collab/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/sridharvjk-collab/leetcode/tree/master/0207-course-schedule) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/sridharvjk-collab/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Math
 |  |
 | ------- |
@@ -298,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sridharvjk-collab/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/sridharvjk-collab/leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sridharvjk-collab/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/sridharvjk-collab/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Trie
 |  |
 | ------- |
@@ -333,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/sridharvjk-collab/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/sridharvjk-collab/leetcode/tree/master/0496-next-greater-element-i) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sridharvjk-collab/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/sridharvjk-collab/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Knapsack Problem
 |  |
