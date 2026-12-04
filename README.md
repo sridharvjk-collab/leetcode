@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/sridharvjk-collab/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/sridharvjk-collab/leetcode/tree/master/0506-relative-ranks) |
 | [0973-k-closest-points-to-origin](https://github.com/sridharvjk-collab/leetcode/tree/master/0973-k-closest-points-to-origin) |
+| [2974-minimum-number-game](https://github.com/sridharvjk-collab/leetcode/tree/master/2974-minimum-number-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Merge Sort
 |  |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/sridharvjk-collab/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/sridharvjk-collab/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1901-find-a-peak-element-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/1901-find-a-peak-element-ii) |
+| [2974-minimum-number-game](https://github.com/sridharvjk-collab/leetcode/tree/master/2974-minimum-number-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Two Pointers
 |  |
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/sridharvjk-collab/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/sridharvjk-collab/leetcode/tree/master/0506-relative-ranks) |
 | [0973-k-closest-points-to-origin](https://github.com/sridharvjk-collab/leetcode/tree/master/0973-k-closest-points-to-origin) |
+| [2974-minimum-number-game](https://github.com/sridharvjk-collab/leetcode/tree/master/2974-minimum-number-game) |
 ## Matrix
 |  |
 | ------- |
@@ -266,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/sridharvjk-collab/leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/sridharvjk-collab/leetcode/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/sridharvjk-collab/leetcode/tree/master/0682-baseball-game) |
+| [2974-minimum-number-game](https://github.com/sridharvjk-collab/leetcode/tree/master/2974-minimum-number-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Number Theory
 |  |
