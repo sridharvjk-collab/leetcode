@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/sridharvjk-collab/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/sridharvjk-collab/leetcode/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/sridharvjk-collab/leetcode/tree/master/0682-baseball-game) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/sridharvjk-collab/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Design
 |  |
 | ------- |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/sridharvjk-collab/leetcode/tree/master/0875-koko-eating-bananas) |
 | [0973-k-closest-points-to-origin](https://github.com/sridharvjk-collab/leetcode/tree/master/0973-k-closest-points-to-origin) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sridharvjk-collab/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/sridharvjk-collab/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/sridharvjk-collab/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1901-find-a-peak-element-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -315,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/sridharvjk-collab/leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sridharvjk-collab/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/sridharvjk-collab/leetcode/tree/master/0496-next-greater-element-i) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/sridharvjk-collab/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Complete Knapsack
 |  |
 | ------- |
