@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/sridharvjk-collab/leetcode/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/sridharvjk-collab/leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/sridharvjk-collab/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/sridharvjk-collab/leetcode/tree/master/0342-power-of-four) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/sridharvjk-collab/leetcode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/sridharvjk-collab/leetcode/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/sridharvjk-collab/leetcode/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/sridharvjk-collab/leetcode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/sridharvjk-collab/leetcode/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sridharvjk-collab/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0258-add-digits](https://github.com/sridharvjk-collab/leetcode/tree/master/0258-add-digits) |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/sridharvjk-collab/leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/sridharvjk-collab/leetcode/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/sridharvjk-collab/leetcode/tree/master/0682-baseball-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -265,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sridharvjk-collab/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/sridharvjk-collab/leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/sridharvjk-collab/leetcode/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/sridharvjk-collab/leetcode/tree/master/0067-add-binary) |
 | [0140-word-break-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/0140-word-break-ii) |
 | [0420-strong-password-checker](https://github.com/sridharvjk-collab/leetcode/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/sridharvjk-collab/leetcode/tree/master/0451-sort-characters-by-frequency) |
