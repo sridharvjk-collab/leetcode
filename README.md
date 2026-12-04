@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/sridharvjk-collab/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/sridharvjk-collab/leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sridharvjk-collab/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/sridharvjk-collab/leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/0140-word-break-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/sridharvjk-collab/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0198-house-robber](https://github.com/sridharvjk-collab/leetcode/tree/master/0198-house-robber) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/sridharvjk-collab/leetcode/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/sridharvjk-collab/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sridharvjk-collab/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/sridharvjk-collab/leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/0140-word-break-ii) |
 | [0198-house-robber](https://github.com/sridharvjk-collab/leetcode/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/sridharvjk-collab/leetcode/tree/master/0322-coin-change) |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/sridharvjk-collab/leetcode/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/sridharvjk-collab/leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/0140-word-break-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/sridharvjk-collab/leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Simulation
@@ -272,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/sridharvjk-collab/leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/sridharvjk-collab/leetcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/sridharvjk-collab/leetcode/tree/master/0067-add-binary) |
+| [0139-word-break](https://github.com/sridharvjk-collab/leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/0140-word-break-ii) |
 | [0420-strong-password-checker](https://github.com/sridharvjk-collab/leetcode/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/sridharvjk-collab/leetcode/tree/master/0451-sort-characters-by-frequency) |
@@ -281,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sridharvjk-collab/leetcode/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/sridharvjk-collab/leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/0140-word-break-ii) |
 ## String Matching
 |  |
@@ -302,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/sridharvjk-collab/leetcode/tree/master/0049-group-anagrams) |
+| [0139-word-break](https://github.com/sridharvjk-collab/leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/0140-word-break-ii) |
 | [0146-lru-cache](https://github.com/sridharvjk-collab/leetcode/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/sridharvjk-collab/leetcode/tree/master/0217-contains-duplicate) |
@@ -371,4 +377,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/sridharvjk-collab/leetcode/tree/master/0543-diameter-of-binary-tree) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/sridharvjk-collab/leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
