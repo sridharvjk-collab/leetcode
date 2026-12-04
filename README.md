@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/sridharvjk-collab/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/sridharvjk-collab/leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [0387-first-unique-character-in-a-string](https://github.com/sridharvjk-collab/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 ## Tree
 |  |
 | ------- |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/sridharvjk-collab/leetcode/tree/master/0067-add-binary) |
 | [0139-word-break](https://github.com/sridharvjk-collab/leetcode/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/sridharvjk-collab/leetcode/tree/master/0140-word-break-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/sridharvjk-collab/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0420-strong-password-checker](https://github.com/sridharvjk-collab/leetcode/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/sridharvjk-collab/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0551-student-attendance-record-i](https://github.com/sridharvjk-collab/leetcode/tree/master/0551-student-attendance-record-i) |
@@ -316,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/sridharvjk-collab/leetcode/tree/master/0146-lru-cache) |
 | [0217-contains-duplicate](https://github.com/sridharvjk-collab/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/sridharvjk-collab/leetcode/tree/master/0268-missing-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/sridharvjk-collab/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/sridharvjk-collab/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/sridharvjk-collab/leetcode/tree/master/0496-next-greater-element-i) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -376,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/sridharvjk-collab/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/sridharvjk-collab/leetcode/tree/master/0451-sort-characters-by-frequency) |
 ## DP on Trees
 |  |
