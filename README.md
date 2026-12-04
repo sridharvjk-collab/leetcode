@@ -225,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/sridharvjk-collab/leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1447-simplified-fractions](https://github.com/sridharvjk-collab/leetcode/tree/master/1447-simplified-fractions) |
 | [1486-xor-operation-in-an-array](https://github.com/sridharvjk-collab/leetcode/tree/master/1486-xor-operation-in-an-array) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/sridharvjk-collab/leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Geometry
 |  |
 | ------- |
