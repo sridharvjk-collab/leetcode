@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/sridharvjk-collab/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/sridharvjk-collab/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2974-minimum-number-game](https://github.com/sridharvjk-collab/leetcode/tree/master/2974-minimum-number-game) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/sridharvjk-collab/leetcode/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sridharvjk-collab/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Two Pointers
 |  |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1447-simplified-fractions](https://github.com/sridharvjk-collab/leetcode/tree/master/1447-simplified-fractions) |
 | [1486-xor-operation-in-an-array](https://github.com/sridharvjk-collab/leetcode/tree/master/1486-xor-operation-in-an-array) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/sridharvjk-collab/leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/sridharvjk-collab/leetcode/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Geometry
 |  |
 | ------- |
